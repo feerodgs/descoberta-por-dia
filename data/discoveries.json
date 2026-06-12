@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "curiosidade": "As estrelas que você vê no céu noturno não existem necessariamente agora. A luz de algumas delas levou milhares de anos para chegar até seus olhos — você está literalmente contemplando o passado.",
+    "pergunta": "Se você pudesse enxergar um momento específico do passado com a mesma clareza com que vê as estrelas, qual momento escolheria?",
+    "categoria": "astronomia",
+    "fonte": "Astrofísica geral"
+  },
+  {
+    "id": 2,
+    "curiosidade": "Polvos têm três corações, sangue azul e nove cérebros — um central e um em cada tentáculo. Cada tentáculo pode agir de forma semi-autônoma, tomando decisões simples sem consultar o cérebro central.",
+    "pergunta": "Se partes de você pudessem agir de forma completamente independente, qual parte seria mais confiável?",
+    "categoria": "biologia",
+    "fonte": "Marine Biology Reviews"
+  },
+  {
+    "id": 3,
+    "curiosidade": "O paradoxo do navio de Teseu questiona: se um navio tem todas as suas peças substituídas gradualmente, ele ainda é o mesmo navio? Os filósofos debatem isso há mais de dois mil anos sem consenso.",
+    "pergunta": "Quanto de você permanece o mesmo desde a infância — e o que exatamente mudou?",
+    "categoria": "filosofia",
+    "fonte": "Plutarco, Vidas Paralelas"
+  },
+  {
+    "id": 4,
+    "curiosidade": "A palavra 'saudade' em português não tem tradução direta em nenhuma outra língua. Ela descreve um anseio melancólico por algo amado que pode nunca mais retornar — e os portugueses consideram isso parte da alma nacional.",
+    "pergunta": "Existe algo de que você sente saudade sabendo que nunca vai voltar — e você já se permitiu sentir isso completamente?",
+    "categoria": "linguagem",
+    "fonte": "Dicionário Houaiss; estudos de linguística cultural"
+  },
+  {
+    "id": 5,
+    "curiosidade": "Uma colmeia de abelhas não tem nenhuma hierarquia de comando. Todas as decisões — para onde ir, quando enxamear, o que construir — emergem da inteligência coletiva das operárias através de dança e química, sem nenhuma abelha 'no comando'.",
+    "pergunta": "Quais decisões importantes em sua vida foram tomadas por influências ao redor, sem que você percebesse que estava sendo guiado?",
+    "categoria": "biologia",
+    "fonte": "The Honey Bee — Mark L. Winston, 1991"
+  },
+  {
+    "id": 6,
+    "curiosidade": "O número de neurônios no cérebro humano (cerca de 86 bilhões) é próximo ao número de estrelas na Via Láctea. O número de conexões entre esses neurônios — estimado em 100 trilhões — supera as estrelas observáveis no universo conhecido.",
+    "pergunta": "O que te assombra mais: a imensidão do universo lá fora ou a complexidade do universo dentro de você?",
+    "categoria": "neurociência",
+    "fonte": "Azevedo et al., 2009 — Journal of Comparative Neurology"
+  },
+  {
+    "id": 7,
+    "curiosidade": "Os romanos antigos não tinham palavra para a cor azul. Homero descrevia o mar como 'cor de vinho'. Pesquisas mostram que culturas sem nome para uma cor têm dificuldade genuína em distingui-la — a linguagem molda o que conseguimos enxergar.",
+    "pergunta": "O que mais existe ao seu redor que você não consegue perceber porque ainda não tem nome para isso?",
+    "categoria": "linguagem",
+    "fonte": "Guy Deutscher — Through the Language Glass, 2010"
+  },
+  {
+    "id": 8,
+    "curiosidade": "Quando você olha no espelho, vê uma imagem invertida de si mesmo — não como os outros te enxergam. A câmera frontal do celular exibe a imagem espelhada para parecer familiar, mas salva a imagem real.",
+    "pergunta": "Quão diferente a versão de você que o mundo enxerga é da versão que você acredita ser?",
+    "categoria": "física",
+    "fonte": "Óptica geométrica"
+  },
+  {
+    "id": 9,
+    "curiosidade": "Cleopatra viveu mais perto no tempo da Pizza Hut do que da construção das Pirâmides de Gizé. As pirâmides foram construídas há cerca de 4.500 anos; Cleopatra viveu há 2.000 anos; a Pizza Hut foi fundada em 1958.",
+    "pergunta": "Qual evento histórico que você considera 'antigo' é mais recente do que parece — e o que isso muda na forma como você pensa no tempo?",
+    "categoria": "história",
+    "fonte": "Cronologia histórica geral"
+  },
+  {
+    "id": 10,
+    "curiosidade": "Há mais combinações possíveis em um baralho de 52 cartas embaralhado do que segundos existem desde o Big Bang. Se você embaralhar um baralho, é quase certo que aquela sequência específica nunca existiu antes e nunca existirá de novo.",
+    "pergunta": "O que no seu dia de hoje é tão único que nunca vai se repetir exatamente da mesma forma?",
+    "categoria": "matemática",
+    "fonte": "Combinatória — 52! ≈ 8 × 10⁶⁷"
+  },
+  {
+    "id": 11,
+    "curiosidade": "Árvores de uma mesma floresta compartilham nutrientes através de redes de fungos no solo — a 'wood wide web'. Árvores mais velhas alimentam ativamente mudas menores, inclusive de outras espécies, mesmo sem nenhum benefício imediato aparente.",
+    "pergunta": "Quem foram as 'árvores velhas' que te alimentaram silenciosamente, sem que você tivesse pedido?",
+    "categoria": "biologia",
+    "fonte": "Suzanne Simard — Finding the Mother Tree, 2021"
+  },
+  {
+    "id": 12,
+    "curiosidade": "O silêncio total não existe para humanos. Em câmaras anecoicas — os ambientes mais silenciosos já construídos — as pessoas começam a ouvir o próprio coração batendo, o sangue circulando e o sistema nervoso funcionando.",
+    "pergunta": "Quando foi a última vez que você ficou em silêncio tempo suficiente para ouvir algo que normalmente é abafado pelo ruído?",
+    "categoria": "comportamento",
+    "fonte": "Estudos em câmaras anecoicas — Microsoft Research e Bell Labs"
+  },
+  {
+    "id": 13,
+    "curiosidade": "O conceito japonês de 'ma' (間) descreve o espaço vazio entre as coisas — uma pausa, um intervalo, um silêncio — como algo com significado próprio. Na música, na arquitetura e na conversa, o vazio é tratado como elemento ativo, não como ausência.",
+    "pergunta": "Que espaços vazios na sua vida podem estar carregando mais significado do que você percebe?",
+    "categoria": "filosofia",
+    "fonte": "Estética japonesa — conceito de Ma (間)"
+  },
+  {
+    "id": 14,
+    "curiosidade": "A luz do sol que aquece sua pele hoje saiu do núcleo do Sol há cerca de 100.000 anos — esse é o tempo que um fóton leva para atravessar o interior denso da estrela em um caminho aleatório. A viagem até a Terra, depois disso, dura apenas 8 minutos.",
+    "pergunta": "O que em sua vida foi gestado por muito tempo internamente antes de finalmente emergir?",
+    "categoria": "astronomia",
+    "fonte": "Astrofísica solar — random walk de fótons"
+  }
+]

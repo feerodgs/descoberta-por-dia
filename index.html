@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uma Descoberta por Dia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas-estrelas" aria-hidden="true"></canvas>
+  <canvas id="canvas-constelacao" aria-hidden="true"></canvas>
+
+  <div class="container">
+    <header class="saudacao">
+      <p class="saudacao-texto" id="saudacao-texto">Olá, exploradora.</p>
+      <p class="saudacao-subtexto">Hoje encontrei algo que achei que você gostaria de descobrir.</p>
+    </header>
+
+    <section class="secao-descoberta">
+      <div class="card-descoberta" id="card-descoberta" aria-live="polite">
+        <div class="card-carregando" id="card-carregando">
+          <div class="spinner" role="status" aria-label="Carregando descoberta"></div>
+          <p>Consultando o universo…</p>
+        </div>
+        <div class="card-conteudo" id="card-conteudo">
+          <div class="card-topo">
+            <span class="titulo-tag" id="titulo-tag"></span>
+            <span class="badge-rara" id="badge-rara">✦ Lendária</span>
+          </div>
+          <p class="fato" id="fato"></p>
+          <div class="separador" aria-hidden="true">✦</div>
+          <blockquote class="pergunta" id="pergunta"></blockquote>
+        </div>
+      </div>
+
+      <button class="btn-nova" id="btn-nova" disabled aria-label="Carregar nova descoberta">
+        <span class="btn-icon" aria-hidden="true">✦</span>
+        Nova Descoberta
+      </button>
+    </section>
+
+    <section class="secao-historico" id="secao-historico" aria-labelledby="historico-titulo">
+      <h2 class="historico-titulo" id="historico-titulo">Diário de Explorações</h2>
+      <div class="historico-lista" id="historico-lista"></div>
+    </section>
+  </div>
+
+  <div class="modal-conquista" id="modal-conquista" role="alert" aria-live="assertive">
+    <div class="modal-conquista-corpo">
+      <span class="modal-icone" id="modal-icone" aria-hidden="true"></span>
+      <p class="modal-subtitulo">Nova conquista</p>
+      <p class="modal-titulo-conquista" id="modal-titulo-conquista"></p>
+      <p class="modal-desc-conquista" id="modal-desc-conquista"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
